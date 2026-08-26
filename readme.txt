@@ -1,5 +1,5 @@
 # NILM Sistem za Detekciju Vampirske Energije
-**Predmet:** Napredni infrastrukturni sistemi
+**Predmet:** Big data
 **Autor:** Ivan Dolenac
 
 ## 📝 Opis projekta
